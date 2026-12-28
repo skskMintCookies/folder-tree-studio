@@ -1,0 +1,12 @@
+# Python bytecode
+__pycache__/
+*.py[codz]
+
+# Generated output
+/src/output/
+
+# Project distribution archives
+/folder-tree-studio_*.zip
+
+# Project archive directory
+/archive/
